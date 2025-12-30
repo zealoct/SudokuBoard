@@ -164,6 +164,7 @@ function onKeypad(num) {
   }
   renderCell(r, c);
   applyMatchHighlights();
+  applyPeerHighlights();
   updateNumberKeyStates();
   updateStatsDisplays();
 }
@@ -184,6 +185,7 @@ function applyValueToSelected(num) {
   }
   renderCell(r, c);
   applyMatchHighlights();
+  applyPeerHighlights();
   updateNumberKeyStates();
   updateStatsDisplays();
 }
